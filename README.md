@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Sahal Mulla 👋
 
-<!--
-**sahalMulla/sahalMulla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Computer Engineering Student | Aspiring Software Engineer**
 
-Here are some ideas to get you started:
+I am focused on building practical software across **Full-Stack Engineering**, **AI/ML**, and **Data Structures & Algorithms**. Currently sharpening my development skills and building real-world web and machine learning applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Tools
+* **Languages:** Python, C/C++, JavaScript, HTML5, CSS3
+* **Web & Backend:** Flask, Streamlit
+* **AI / Machine Learning:** NumPy, Pandas, Scikit-Learn, Jupyter Notebook
+* **Databases & Tools:** SQLite, Git, GitHub
+
+### 📌 Featured Work
+* **[Diabetes Detection System](https://github.com)** — End-to-end ML classification web app built with Python, Scikit-Learn, and Streamlit.
+* **[GlobeTrotter (Odoo Hackathon)](https://github.com)** — Full-stack travel planning prototype built with Flask and SQLite.
+
+### 🌱 Currently Focusing On
+* Mastering **Data Structures & Algorithms** and **Full-Stack AI Development**.
+* Building clean, well-documented, and scalable software projects.
