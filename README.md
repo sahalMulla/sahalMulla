@@ -17,3 +17,6 @@ I am focused on building practical software across **Full-Stack Engineering**, *
 ### 🌱 Currently Focusing On
 * Mastering **Data Structures & Algorithms** and **Full-Stack AI Development**.
 * Building clean, well-documented, and scalable software projects.
+
+### 🤝 Connect with Me
+* **LinkedIn:** [linkedin.com/in/sahal-mulla](https://www.linkedin.com/in/sahal-mulla/)
